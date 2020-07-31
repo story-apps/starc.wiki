@@ -2,7 +2,7 @@ If the Story Architect does not support your preferred language, you can fix it.
 
 1. You need to go to our translation platform by [this link](https://www.transifex.com/story-apps/starc/). 
 2. Then you need to press the "Help Translate "Story Architect" button at the top on the page.
-3. Next, you need to sign up for the Transiflex site (it's a third-party platform that we use to work with translations). 
+3. Next, you need to sign up for the Transifex site (it's a third-party platform that we use to work with translations). 
     1. Fill username, email, and password fields and press the SIGNUP button. 
     2. Then set up your name and other fields for your account (if you don't know what to choose in the Department and Job Title fields, we recommend you to use Product for Department and Individual Contributor for the Job Title field).
     3. In the next screen toggle "Join an existing project" icon and press the Next button.
