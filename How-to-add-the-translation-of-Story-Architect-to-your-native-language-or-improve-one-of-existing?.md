@@ -11,6 +11,6 @@ If the Story Architect does not support your preferred language, you can fix it.
 5. And now you can join the team, if a language you want to add translation for, exists, or request language if not.
 6. After that, we'll accept your request and add you to the translators team so you can make a translation for your native language!
 
-All questions related to the context or meaning of phrases for translation will be answered in our [Telegram chat](https://t.me/starcapp_translation).
+Answers to all questions related to the context or meaning of phrases for translation will be placed in our [Telegram chat](https://t.me/starcapp_translation).
 
 Welcome to the family! :) 
