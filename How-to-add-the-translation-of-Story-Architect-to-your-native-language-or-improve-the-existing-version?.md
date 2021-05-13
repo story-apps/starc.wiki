@@ -13,6 +13,6 @@ There are just 6 simple steps:
 5. You can now join the team if a language you want to add the translation for exists or request a new translation if it’s not there yet.
 6. After that, we'll accept your request and add you to the translators team so you can make a translation for your native language!
 
-All Q&A related to the context or meaning of phrases for translation will take place in our [Telegram chat](https://t.me/starcapp_translation).
+All Q&A related to the context or meaning of phrases for translation will take place in our [Telegram chat](https://t.me/starcapp_translation) or [Discord channel](https://discord.gg/EZxgWKs9fU).
 
 Welcome to the family! :) 
